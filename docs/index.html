@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dubai Metro: Red Line Driver</title>
+<style>
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#0b0f14;color:#e8edf2;line-height:1.55}
+header{padding:64px 24px 40px;text-align:center;background:linear-gradient(#7a0c14,#0b0f14)}
+h1{margin:0 0 8px;font-size:2.4rem} header p{margin:0;opacity:.85}
+main{max-width:980px;margin:auto;padding:24px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+a.b{background:#e0262f;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+a.b.o{background:transparent;border:1px solid #e8edf2}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:24px 0}
+.g img{width:100%;border-radius:8px;display:block}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.f div{background:#141b24;padding:16px;border-radius:8px}
+h2{margin-top:40px} code{background:#141b24;padding:2px 6px;border-radius:4px}
+footer{text-align:center;opacity:.6;padding:32px;font-size:.9rem}
+</style></head><body>
+<header><h1>Dubai Metro: Red Line Driver</h1>
+<p>A 3D train-driving simulator in pure Java. No game engine, no libraries.</p>
+<div class="btns"><a class="b" href="https://github.com/yellamsettysushanth/DubaiMetro-RedLineDriver/raw/main/DubaiMetro.jar">Download the game (.jar)</a>
+<a class="b o" href="Project_Report.pdf">Read the report</a>
+<a class="b o" href="https://github.com/yellamsettysushanth/DubaiMetro-RedLineDriver">Source code</a></div></header>
+<main>
+<div class="g"><img src="img/03_cab_day.jpg" alt="Driver cab by day"><img src="img/04_cab_night.jpg" alt="Driver cab at night">
+<img src="img/08_chase_day.jpg" alt="Chase camera"><img src="img/07_drone_camera_night.jpg" alt="Drone camera at night"></div>
+<h2>What is in it</h2>
+<div class="f">
+<div><b>Real driving</b><br>Throttle, brake, doors, signals and the ATP safety system on the Red Line.</div>
+<div><b>Own 3D renderer</b><br>Z-buffer rasteriser, procedural textures, sun shadows, bloom and tone mapping, all in Java2D.</div>
+<div><b>Day and night</b><br>Switch lighting and cameras: cab, chase, side, front, drone.</div>
+<div><b>Scored runs</b><br>Timetable, stopping accuracy, comfort and penalties, with an autopilot for testing.</div></div>
+<h2>Run it</h2>
+<p>Needs Java 17 or newer. Download the jar, then run <code>java -jar DubaiMetro.jar</code>.</p>
+<h2>About</h2>
+<p>BITS Pilani Dubai Campus, CS F213 Object Oriented Programming.<br>Sushanth Yellamsetty (2025A7PS0223U) and Kenil Pareshbhai Dobariya (2025A7PS0222U).</p>
+</main><footer>MIT License</footer></body></html>

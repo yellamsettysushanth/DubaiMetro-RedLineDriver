@@ -1,0 +1,16 @@
+# build output (recreate with ./build.sh or build.bat)
+out/
+*.class
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python cache from tools/
+__pycache__/
+
+# jar made by build.sh (the final game is DubaiMetro.jar)
+DubaiMetro-from-source.jar

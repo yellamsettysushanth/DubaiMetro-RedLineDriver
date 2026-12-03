@@ -1,0 +1,7 @@
+PASS  intersecting solids change order across the frame
+PASS  opaque depth is independent of order and band count
+PASS  intersecting glass is sorted per pixel
+PASS  near-plane crossing stays bounded
+PASS  geometry behind the eye is rejected
+PASS  vertical frustum culling
+PASS  six camera transitions leave simulation state intact
