@@ -1,0 +1,2 @@
+DAY parallel=false (8 bands)  sky 1.4 ms  scene 5.7 ms  draw 35.1 ms  polys 7497
+DAY parallel=true (8 bands)  sky 0.0 ms  scene 4.8 ms  draw 10.4 ms  polys 7497

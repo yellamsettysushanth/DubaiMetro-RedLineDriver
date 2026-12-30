@@ -1,0 +1,2 @@
+NIGHT parallel=false (8 bands)  sky 1.3 ms  scene 4.7 ms  draw 34.7 ms  polys 7497
+NIGHT parallel=true (8 bands)  sky 0.0 ms  scene 4.0 ms  draw 12.2 ms  polys 7497

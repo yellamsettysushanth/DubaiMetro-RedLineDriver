@@ -1,0 +1,21 @@
+digraph Workflow {
+  graph [rankdir=LR, fontname="Helvetica", label="Every station stop follows the same cycle until the last station", labelloc=t, fontsize=16];
+  node  [shape=box, style="rounded", fontname="Helvetica", fontsize=11, color="#8a8f87"];
+  edge  [color="#8a8f87", fontname="Helvetica", fontsize=10];
+  board [label="Passengers board"];
+  close [label="Close doors (D)"];
+  signal [label="Wait for green\nstarting signal"];
+  drive [label="Drive, obey limits\n(ATP watches speed)"];
+  marker [label="On the\nmarker?", shape=diamond];
+  reverse [label="Reverse (R)\nback up slowly"];
+  open [label="Open doors (D)\nstop is scored"];
+  last [label="Last\nstation?", shape=diamond];
+  results [label="Results and grade", style="rounded,filled", fillcolor="#e3eefa", color="#2a78cf", penwidth=2];
+  board -> close -> signal -> drive -> marker;
+  marker -> open [label="yes"];
+  marker -> reverse [label="no: overran"];
+  reverse -> marker;
+  open -> last;
+  last -> results [label="yes"];
+  last -> board [label="no: next station"];
+}

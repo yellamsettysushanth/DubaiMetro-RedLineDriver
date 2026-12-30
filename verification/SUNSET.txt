@@ -1,0 +1,2 @@
+SUNSET parallel=false (8 bands)  sky 1.3 ms  scene 6.0 ms  draw 35.1 ms  polys 7496
+SUNSET parallel=true (8 bands)  sky 0.0 ms  scene 4.6 ms  draw 11.8 ms  polys 7496

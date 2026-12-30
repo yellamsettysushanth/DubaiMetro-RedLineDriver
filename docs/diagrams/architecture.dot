@@ -1,0 +1,17 @@
+digraph Architecture {
+  graph [rankdir=TB, fontname="Helvetica", label="Dubai Metro: Red Line Driver - layered architecture", labelloc=t, fontsize=16, nodesep=0.5, ranksep=0.7];
+  node  [shape=box, style="rounded", fontname="Helvetica", fontsize=11, color="#8a8f87"];
+  edge  [color="#8a8f87", fontname="Helvetica", fontsize=10];
+  app [label="Application layer  (metro.app)\nGameApp game loop | MenuScreen | DriveScreen | ResultScreen | CameraRig | Walker", width=7];
+  { rank=same;
+    ui [label="Presentation  (metro.ui + metro.audio)\nHud | CabDashboard | LineMap | SoundEngine"];
+    world [label="World  (metro.world)\nBuildings | stations | viaduct\nTrainModel | Traffic"];
+    render [label="Rendering  (metro.render)\nRenderer3D | Camera | Poly\nFrameTarget | SkyRenderer"];
+  }
+  sim [label="Simulation layer  (metro.sim, no graphics code)\nDriveSession | Train | Atp | Doors | Timetable | ScoreCard | AutoPilot | HighScores", style="rounded,filled", fillcolor="#e3eefa", color="#2a78cf", penwidth=2, width=7];
+  app -> ui; app -> world; app -> render;
+  world -> render [label=" draws"];
+  ui -> sim [label=" reads"];
+  world -> sim [label=" reads route\n and trains"];
+  sim -> ui [style=dashed, label=" events\n (SimListener)"];
+}

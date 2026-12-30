@@ -1,0 +1,26 @@
+digraph Classes {
+  graph [rankdir=BT, fontname="Helvetica", label="Main class hierarchies and interfaces\n(solid = extends, dashed = implements, diamond = owns)", labelloc=t, fontsize=15, nodesep=0.35];
+  node  [shape=record, fontname="Helvetica", fontsize=10, color="#8a8f87"];
+  edge  [color="#8a8f87", arrowhead=empty];
+  Vehicle [label="{«abstract»\nVehicle|update(dt)}"];
+  Train [label="{Train|player physics}"];
+  ServiceTrain [label="{ServiceTrain|other track}"];
+  DriveSession [label="{DriveSession|Train, Atp, Timetable,\nScoreCard, ServiceTrain[ ],\nSimListener[ ]}", style=filled, fillcolor="#e3eefa", color="#2a78cf"];
+  TrainOperator [label="{«interface»\nTrainOperator|operate()}"];
+  AutoPilot [label="{AutoPilot|computer driver}"];
+  SimListener [label="{«interface»\nSimListener|game events}"];
+  SoundEngine; Toasts;
+  Screen [label="{«interface»\nScreen|update(), render()}"];
+  MenuScreen; DriveScreen; ResultScreen;
+  WorldObject [label="{«abstract»\nWorldObject|render()}"];
+  StaticMesh [label="{StaticMesh|fixed polygons}"];
+  Building [label="{«abstract»\nBuilding|build() / shape()}"];
+  Train -> Vehicle; ServiceTrain -> Vehicle;
+  AutoPilot -> TrainOperator [style=dashed];
+  SoundEngine -> SimListener [style=dashed]; Toasts -> SimListener [style=dashed];
+  MenuScreen -> Screen [style=dashed]; DriveScreen -> Screen [style=dashed]; ResultScreen -> Screen [style=dashed];
+  StaticMesh -> WorldObject; Building -> StaticMesh;
+  Types [label="{12 building types|GlassTower, PodiumTower, CrownTower\nSteppedTower, ResidentialBlock\nRoundTower, ChamferTower, TwistedTower\n\nlandmarks: BurjKhalifa, EmiratesTowers\nTradeCentreTower, SkiMall}"];
+  Types -> Building;
+  DriveSession -> Train [dir=both, arrowhead=none, arrowtail=diamond, label=" owns", fontname="Helvetica", fontsize=10];
+}

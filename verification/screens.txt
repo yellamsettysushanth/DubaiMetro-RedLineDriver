@@ -1,0 +1,12 @@
+rendered menu
+rendered platform
+rendered cab
+rendered camera2
+rendered camera3
+rendered camera4
+rendered camera5
+rendered camera6
+rendered map
+rendered help
+rendered results
+complete COMPLETE stops=3

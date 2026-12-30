@@ -1,0 +1,48 @@
+Dubai Metro self-test
+  ok  handle stops at P4
+  ok  handle stops at EB
+  ok  run starts at the platform with doors open
+  ok  doors-open interlock stops the train taking power
+  ok  closing doors early is penalised
+  ok  doors closed -> running phase
+  ok  running the red starting signal is detected
+  ok  P4 accelerates to a realistic top speed: 95
+  ok  full service brake stops the train
+  ok  ATP applies the emergency brake on overspeed
+  ok  TRAINEE: autopilot completes the full line
+
+      World Trade Centre         err -0.13 m  delay -11.0 s  acc 100  time 100  comfort  97  pen   0
+      Emirates Towers            err -0.10 m  delay -10.3 s  acc 100  time 100  comfort  97  pen   0
+      Financial Centre           err -0.09 m  delay -10.0 s  acc 100  time 100  comfort  97  pen   0
+      Burj Khalifa / Dubai Mall  err -0.12 m  delay -11.2 s  acc 100  time 100  comfort  97  pen   0
+      Business Bay               err -0.12 m  delay -11.6 s  acc 100  time 100  comfort  97  pen   0
+      Garmin                     err -0.11 m  delay -10.7 s  acc 100  time 100  comfort  97  pen   0
+      Equiti                     err -0.11 m  delay -14.5 s  acc 100  time 100  comfort  97  pen   0
+      Mall of the Emirates       err -0.11 m  delay -12.7 s  acc 100  time 100  comfort  97  pen   0
+  ok  TRAINEE: autopilot earns no penalties (max over limit 0.0 km/h)
+  ok  TRAINEE: autopilot grade S (2376/2400)
+  ok  DRIVER: autopilot completes the full line
+
+      World Trade Centre         err -0.13 m  delay -11.0 s  acc 100  time 100  comfort  97  pen   0
+      Emirates Towers            err -0.10 m  delay -10.3 s  acc 100  time 100  comfort  97  pen   0
+      Financial Centre           err -0.09 m  delay -10.0 s  acc 100  time 100  comfort  97  pen   0
+      Burj Khalifa / Dubai Mall  err -0.12 m  delay -11.2 s  acc 100  time 100  comfort  97  pen   0
+      Business Bay               err -0.12 m  delay -11.6 s  acc 100  time 100  comfort  97  pen   0
+      Garmin                     err -0.11 m  delay -10.7 s  acc 100  time 100  comfort  97  pen   0
+      Equiti                     err -0.11 m  delay -14.5 s  acc 100  time 100  comfort  97  pen   0
+      Mall of the Emirates       err -0.11 m  delay -12.7 s  acc 100  time 100  comfort  97  pen   0
+  ok  DRIVER: autopilot earns no penalties (max over limit 0.0 km/h)
+  ok  DRIVER: autopilot grade S (2376/2400)
+  ok  EXPERT: autopilot completes the full line
+
+      World Trade Centre         err -0.13 m  delay -11.0 s  acc 100  time 100  comfort  97  pen   0
+      Emirates Towers            err -0.10 m  delay -10.3 s  acc 100  time 100  comfort  97  pen   0
+      Financial Centre           err -0.09 m  delay -10.0 s  acc 100  time 100  comfort  97  pen   0
+      Burj Khalifa / Dubai Mall  err -0.12 m  delay -11.2 s  acc 100  time 100  comfort  97  pen   0
+      Business Bay               err -0.12 m  delay -11.6 s  acc 100  time 100  comfort  97  pen   0
+      Garmin                     err -0.11 m  delay -10.7 s  acc 100  time 100  comfort  97  pen   0
+      Equiti                     err -0.11 m  delay -14.5 s  acc 100  time 100  comfort  97  pen   0
+      Mall of the Emirates       err -0.11 m  delay -12.7 s  acc 100  time 100  comfort  97  pen   0
+  ok  EXPERT: autopilot earns no penalties (max over limit 0.0 km/h)
+  ok  EXPERT: autopilot grade S (2376/2400)
+19 checks passed

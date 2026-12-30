@@ -1,0 +1,18 @@
+DAY world built in 614 ms, 207876 static polys
+  view 0: 4600 polys, 638 ms
+  view 1: 8324 polys, 159 ms
+  view 2: 5515 polys, 40 ms
+  view 3: 4479 polys, 41 ms
+  view 4: 9470 polys, 63 ms
+SUNSET world built in 2302 ms, 207876 static polys
+  view 0: 4599 polys, 277 ms
+  view 1: 8323 polys, 91 ms
+  view 2: 5514 polys, 44 ms
+  view 3: 4478 polys, 58 ms
+  view 4: 9471 polys, 72 ms
+NIGHT world built in 130 ms, 207876 static polys
+  view 0: 4642 polys, 205 ms
+  view 1: 8366 polys, 107 ms
+  view 2: 5515 polys, 41 ms
+  view 3: 4479 polys, 34 ms
+  view 4: 9512 polys, 50 ms
